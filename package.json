@@ -7,7 +7,7 @@
     "browserfy": "^1.0.0",
     "d3": "^7.9.0",
     "npm": "^11.11.0",
-    "wellio": "^0.1.8"
+    "wellio": "^0.1.17"
   },
   "description": "Provides functionality to visualize well logs, particularly those already converted to JSON, using d3.js visualization library.",
   "devDependencies": {
@@ -20,8 +20,8 @@
     "eslint-plugin-node": "^6.0.1",
     "eslint-plugin-promise": "^3.7.0",
     "eslint-plugin-standard": "^3.0.1",
-    "tape": "~4.9.0",
-    "jest": "^29.7.0"
+    "jest": "^29.7.0",
+    "tape": "~4.9.0"
   },
   "directories": {
     "doc": "docs",
